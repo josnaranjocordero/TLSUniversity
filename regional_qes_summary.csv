@@ -1,0 +1,8 @@
+region,n,mean_qes,median_qes,std_qes
+Africa,158,0.797,1.0,0.55
+Arab Countries,144,0.854,1.0,0.689
+Asia,129,0.829,1.0,0.708
+Europe,129,0.822,1.0,0.631
+LATAM,129,1.031,1.0,0.624
+North America,144,0.924,1.0,0.592
+Oceania,136,0.706,1.0,0.585
